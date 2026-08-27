@@ -63,20 +63,20 @@ export default function Achievements() {
       {/* Stat Counters Grid */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-32">
         {stats.map((stat, idx) => (
-          <div key={idx} className="flex flex-col items-center justify-center p-8 border-double border-4 border-concrete hover:border-acid transition-colors group relative overflow-hidden bg-obsidian">
-            <OrnateCorner className="absolute -top-1 -left-1 w-6 h-6 text-concrete/50 group-hover:text-acid transition-colors z-20" />
-            <OrnateCorner className="absolute -top-1 -right-1 w-6 h-6 text-concrete/50 group-hover:text-acid transition-colors z-20 scale-x-[-1]" />
-            <OrnateCorner className="absolute -bottom-1 -left-1 w-6 h-6 text-concrete/50 group-hover:text-acid transition-colors z-20 scale-y-[-1]" />
-            <OrnateCorner className="absolute -bottom-1 -right-1 w-6 h-6 text-concrete/50 group-hover:text-acid transition-colors z-20 scale-x-[-1] scale-y-[-1]" />
+          <div key={idx} className="flex flex-col items-center justify-center p-8 border-double border-4 border-concrete md:hover:border-acid active:border-acid md:hover:shadow-[0_0_30px_rgba(212,255,0,0.2)] active:shadow-[0_0_30px_rgba(212,255,0,0.4)] transition-all duration-300 group relative overflow-hidden bg-obsidian">
+            <OrnateCorner className="absolute -top-1 -left-1 w-6 h-6 text-concrete/50 md:group-hover:text-acid group-active:text-acid transition-colors z-20" />
+            <OrnateCorner className="absolute -top-1 -right-1 w-6 h-6 text-concrete/50 md:group-hover:text-acid group-active:text-acid transition-colors z-20 scale-x-[-1]" />
+            <OrnateCorner className="absolute -bottom-1 -left-1 w-6 h-6 text-concrete/50 md:group-hover:text-acid group-active:text-acid transition-colors z-20 scale-y-[-1]" />
+            <OrnateCorner className="absolute -bottom-1 -right-1 w-6 h-6 text-concrete/50 md:group-hover:text-acid group-active:text-acid transition-colors z-20 scale-x-[-1] scale-y-[-1]" />
 
-            <stat.icon className="w-6 h-6 text-concrete mb-4 group-hover:text-obsidian transition-colors relative z-20" />
-            <div className="font-syne font-bold text-4xl md:text-5xl text-chalk group-hover:text-obsidian transition-colors relative z-20">
+            <stat.icon className="w-6 h-6 text-concrete mb-4 md:group-hover:text-obsidian group-active:text-obsidian transition-colors relative z-20" />
+            <div className="font-syne font-bold text-4xl md:text-5xl text-chalk md:group-hover:text-obsidian group-active:text-obsidian transition-colors relative z-20">
               <Counter from={0} to={stat.value} suffix={stat.suffix} />
             </div>
-            <div className="font-mono text-xs uppercase tracking-widest text-chalk/50 group-hover:text-obsidian mt-2 transition-colors text-center relative z-20">
+            <div className="font-mono text-xs uppercase tracking-widest text-chalk/50 md:group-hover:text-obsidian group-active:text-obsidian mt-2 transition-colors text-center relative z-20">
               {stat.label}
             </div>
-            <div className="absolute inset-0 bg-acid translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out z-0"></div>
+            <div className="absolute inset-0 bg-acid translate-y-full md:group-hover:translate-y-0 group-active:translate-y-0 transition-transform duration-500 ease-out z-0"></div>
           </div>
         ))}
       </div>

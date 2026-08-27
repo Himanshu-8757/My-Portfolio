@@ -70,15 +70,15 @@ export default function Projects() {
               key={project.id} 
               className="w-[100vw] sm:w-[80vw] md:w-[60vw] lg:w-[45vw] h-[60vh] md:h-[70vh] flex-shrink-0 px-4 md:px-8 relative group"
             >
-              <div className="w-full h-full border-double border-4 border-concrete bg-concrete/10 relative overflow-hidden flex flex-col justify-between p-6 md:p-10 transition-colors duration-500 hover:border-acid group">
+              <div className="w-full h-full border-double border-4 border-concrete bg-concrete/10 relative overflow-hidden flex flex-col justify-between p-6 md:p-10 transition-all duration-500 md:hover:border-acid active:border-acid md:hover:shadow-[0_0_30px_rgba(212,255,0,0.2)] active:shadow-[0_0_30px_rgba(212,255,0,0.4)] group">
                 
-                <OrnateCorner className="absolute -top-1 -left-1 w-6 h-6 text-concrete/50 group-hover:text-acid transition-colors z-20" />
-                <OrnateCorner className="absolute -top-1 -right-1 w-6 h-6 text-concrete/50 group-hover:text-acid transition-colors z-20 scale-x-[-1]" />
-                <OrnateCorner className="absolute -bottom-1 -left-1 w-6 h-6 text-concrete/50 group-hover:text-acid transition-colors z-20 scale-y-[-1]" />
-                <OrnateCorner className="absolute -bottom-1 -right-1 w-6 h-6 text-concrete/50 group-hover:text-acid transition-colors z-20 scale-x-[-1] scale-y-[-1]" />
+                <OrnateCorner className="absolute -top-1 -left-1 w-6 h-6 text-concrete/50 md:group-hover:text-acid group-active:text-acid transition-colors z-20" />
+                <OrnateCorner className="absolute -top-1 -right-1 w-6 h-6 text-concrete/50 md:group-hover:text-acid group-active:text-acid transition-colors z-20 scale-x-[-1]" />
+                <OrnateCorner className="absolute -bottom-1 -left-1 w-6 h-6 text-concrete/50 md:group-hover:text-acid group-active:text-acid transition-colors z-20 scale-y-[-1]" />
+                <OrnateCorner className="absolute -bottom-1 -right-1 w-6 h-6 text-concrete/50 md:group-hover:text-acid group-active:text-acid transition-colors z-20 scale-x-[-1] scale-y-[-1]" />
                 
                 {/* Image Placeholder with Parallax effect via CSS */}
-                <div className="absolute inset-0 z-0 opacity-20 grayscale group-hover:grayscale-0 group-hover:opacity-40 transition-all duration-700 bg-[url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80')] bg-cover bg-center origin-center group-hover:scale-105"></div>
+                <div className="absolute inset-0 z-0 opacity-20 grayscale md:group-hover:grayscale-0 group-active:grayscale-0 md:group-hover:opacity-40 group-active:opacity-40 transition-all duration-700 bg-[url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80')] bg-cover bg-center origin-center md:group-hover:scale-105 group-active:scale-105"></div>
                 
                 {/* Content */}
                 <div className="relative z-10">
@@ -91,7 +91,7 @@ export default function Projects() {
                     </span>
                   </div>
                   
-                  <h3 className="font-syne font-bold text-3xl md:text-5xl uppercase mb-4 text-chalk group-hover:text-acid transition-colors">
+                  <h3 className="font-syne font-bold text-3xl md:text-5xl uppercase mb-4 text-chalk md:group-hover:text-acid group-active:text-acid transition-colors">
                     {project.title}
                   </h3>
                   
@@ -109,10 +109,10 @@ export default function Projects() {
                 </div>
 
                 <div className="relative z-10 flex gap-4 mt-8 border-t border-concrete pt-6">
-                  <a href={project.link} className="flex items-center gap-2 font-mono text-sm uppercase hover:text-acid transition-colors magnetic">
+                  <a href={project.link} className="flex items-center gap-2 font-mono text-sm uppercase md:hover:text-acid active:text-acid transition-colors magnetic">
                     <ExternalLink className="w-4 h-4" /> Live Demo
                   </a>
-                  <a href={project.github} className="flex items-center gap-2 font-mono text-sm uppercase hover:text-acid transition-colors magnetic">
+                  <a href={project.github} className="flex items-center gap-2 font-mono text-sm uppercase md:hover:text-acid active:text-acid transition-colors magnetic">
                     <GithubIcon className="w-4 h-4" /> Source
                   </a>
                 </div>

@@ -51,24 +51,24 @@ export default function Skills() {
                 {category.skills.map((skill) => (
                   <div
                     key={skill.name}
-                    className="relative border-double border-4 border-concrete bg-obsidian p-6 group cursor-pointer overflow-hidden transition-colors hover:border-acid magnetic"
+                    className="relative border-double border-4 border-concrete bg-obsidian p-6 group cursor-pointer overflow-hidden transition-all duration-300 md:hover:border-acid active:border-acid md:hover:shadow-[0_0_30px_rgba(212,255,0,0.2)] active:shadow-[0_0_30px_rgba(212,255,0,0.4)] magnetic"
                     onMouseEnter={() => { setHoveredSkill(skill.name); playHover(); }}
                     onMouseLeave={() => setHoveredSkill(null)}
                     onClick={playClick}
                   >
                     {/* Ornate Corner Accents */}
-                    <OrnateCorner className="absolute -top-1 -left-1 w-6 h-6 text-concrete/50 group-hover:text-acid transition-colors z-20" />
-                    <OrnateCorner className="absolute -top-1 -right-1 w-6 h-6 text-concrete/50 group-hover:text-acid transition-colors z-20 scale-x-[-1]" />
-                    <OrnateCorner className="absolute -bottom-1 -left-1 w-6 h-6 text-concrete/50 group-hover:text-acid transition-colors z-20 scale-y-[-1]" />
-                    <OrnateCorner className="absolute -bottom-1 -right-1 w-6 h-6 text-concrete/50 group-hover:text-acid transition-colors z-20 scale-x-[-1] scale-y-[-1]" />
+                    <OrnateCorner className="absolute -top-1 -left-1 w-6 h-6 text-concrete/50 md:group-hover:text-acid group-active:text-acid transition-colors z-20" />
+                    <OrnateCorner className="absolute -top-1 -right-1 w-6 h-6 text-concrete/50 md:group-hover:text-acid group-active:text-acid transition-colors z-20 scale-x-[-1]" />
+                    <OrnateCorner className="absolute -bottom-1 -left-1 w-6 h-6 text-concrete/50 md:group-hover:text-acid group-active:text-acid transition-colors z-20 scale-y-[-1]" />
+                    <OrnateCorner className="absolute -bottom-1 -right-1 w-6 h-6 text-concrete/50 md:group-hover:text-acid group-active:text-acid transition-colors z-20 scale-x-[-1] scale-y-[-1]" />
                     <div className="flex justify-between items-center relative z-10">
                       <div className="flex items-center gap-3">
-                        <span className="font-syne font-bold text-xl md:text-2xl uppercase transition-colors">{skill.name}</span>
-                        <span className="font-mono text-[9px] bg-acid/10 text-acid border border-acid/30 px-2 py-0.5 group-hover:bg-obsidian group-hover:text-acid group-hover:border-obsidian transition-all duration-300 shadow-[0_0_0px_rgba(212,255,0,0)] group-hover:shadow-[0_0_15px_rgba(10,10,12,0.4)] whitespace-nowrap hidden sm:block">
+                        <span className="font-syne font-bold text-xl md:text-2xl uppercase transition-colors md:group-hover:text-[#0a0a0c] group-active:text-[#0a0a0c]">{skill.name}</span>
+                        <span className="font-mono text-[9px] bg-acid/10 text-acid border border-acid/30 px-2 py-0.5 md:group-hover:bg-obsidian group-active:bg-obsidian md:group-hover:text-acid group-active:text-acid md:group-hover:border-obsidian group-active:border-obsidian transition-all duration-300 shadow-[0_0_0px_rgba(212,255,0,0)] md:group-hover:shadow-[0_0_15px_rgba(10,10,12,0.4)] group-active:shadow-[0_0_15px_rgba(10,10,12,0.4)] whitespace-nowrap hidden sm:block">
                           {category.tag}
                         </span>
                       </div>
-                      <span className="font-mono text-xs text-chalk/50 group-hover:text-obsidian transition-colors duration-300">
+                      <span className="font-mono text-xs text-chalk/50 md:group-hover:text-obsidian group-active:text-obsidian transition-colors duration-300">
                         {skill.level}
                       </span>
                     </div>
@@ -94,12 +94,7 @@ export default function Skills() {
                     </AnimatePresence>
 
                     {/* Hover Fill Effect */}
-                    <div className="absolute inset-0 bg-acid translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out z-0"></div>
-                    
-                    {/* Text Color Inversion on Hover */}
-                    <style jsx>{`
-                      .group:hover .font-syne { color: #0a0a0c; }
-                    `}</style>
+                    <div className="absolute inset-0 bg-acid translate-y-full md:group-hover:translate-y-0 group-active:translate-y-0 transition-transform duration-500 ease-out z-0"></div>
                   </div>
                 ))}
               </div>
